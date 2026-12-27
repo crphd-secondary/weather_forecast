@@ -54,6 +54,6 @@ group :test do
   gem "webmock"
 end
 
-gem "faraday", "~> 2.15"
+gem "faraday", "~> 2.17"
 
 gem "tailwindcss-rails", "~> 4.7"
